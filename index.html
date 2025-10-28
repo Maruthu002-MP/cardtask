@@ -1,0 +1,168 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient Cards</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #cfd9df, #e2ebf0);
+      font-family: "Poppins", sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      width: 250px;
+      height: 500px;
+      border-radius: 15px;
+      background: #fff;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: 2s ease;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      border-bottom-left-radius: 200px;
+      border-bottom-right-radius: 100px;
+      transform: scaleX(1.5);
+      z-index: 0;
+    }
+     .card:hover{
+      transform: scale(1.1);
+     }
+
+    .card.red::before {
+      background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    }
+
+    .card.purple::before {
+      background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    }
+
+    .card.blue::before {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+    }
+
+    .card.green::before {
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding-right: 40px;
+      padding-left: 40px;
+    }
+
+    .content h1 {
+      font-size: 50px;
+      margin: 0;
+      padding-top: 120px;
+      color: white;
+    }
+
+    .content h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+      font-weight: 600;
+      padding-top: 120px;
+    }
+
+    .content p {
+      padding-top: 10px;
+      font-size: 13px;
+      color: #666;
+      margin: 0 10px 15px;
+    }
+
+    .content span {
+      display: inline-block;
+      padding: 5px 50px;
+      border-radius: 20px;
+      font-size: 12px;
+      color: white;
+      margin-top: 20px;
+    }
+
+    .card.red span {
+      background: #ff4b2b;
+    }
+    .card.purple span {
+      background: #8e2de2;
+    }
+    .card.blue span {
+      background: #1e3c72;
+    }
+    .card.green span {
+      background: #11998e;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card red">
+      <div class="content">
+        <h1 >1</h1>
+        <h3 >Engineer CPP</h3>
+        <p >Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <span>HTML5</span>
+      </div>
+    </div>
+
+    <div class="card purple">
+      <div class="content">
+        <h1>2</h1>
+        <h3>Engineer CPP</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <span>CSS3</span>
+      </div>
+    </div>
+
+    <div class="card blue">
+      <div class="content">
+        <h1>3</h1>
+        <h3>Engineer CPP</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <span>HTML5</span>
+      </div>
+    </div>
+
+    <div class="card green">
+      <div class="content">
+        <h1>4</h1>
+        <h3>Engineer CPP</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <span>CSS3</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
