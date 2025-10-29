@@ -1,8 +1,6 @@
-
-
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,18 +9,20 @@
     body {
       margin: 0;
       padding: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+      box-sizing: border-box;
       background: linear-gradient(to right, #cfd9df, #e2ebf0);
       font-family: "Poppins", sans-serif;
     }
 
     .container {
+      height: 100vh;
+      width: 100vw;
       display: flex;
+      justify-content: center;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 20px;
+      padding: 1rem;
+      gap: 30px;
     }
 
     .card {
@@ -34,7 +34,8 @@
       text-align: center;
       position: relative;
       overflow: hidden;
-      transition: 2s ease;
+      transition: 0.5s ease;
+
     }
 
     .card::before {
@@ -49,9 +50,10 @@
       transform: scaleX(1.5);
       z-index: 0;
     }
-     .card:hover{
+
+    .card:hover {
       transform: scale(1.1);
-     }
+    }
 
     .card.red::before {
       background: linear-gradient(135deg, #ff4b2b, #ff416c);
@@ -113,25 +115,45 @@
     .card.red span {
       background: #ff4b2b;
     }
+
+    .card.red span:hover {
+      background: linear-gradient(200deg, #ff4b2b, #f4bcb2, #ff416c);
+    }
+
+    .card.purple span:hover {
+      background: linear-gradient(200deg, #8e2de2, #ddc2f6, #4a00e0);
+    }
+
     .card.purple span {
       background: #8e2de2;
     }
+
     .card.blue span {
       background: #1e3c72;
     }
+
+    .card.blue span:hover {
+      background: linear-gradient(200deg, #1e3c72, #c8d7f4, #2a5298);
+    }
+
     .card.green span {
       background: #11998e;
     }
+
+    .card.green span:hover {
+      background: linear-gradient(200deg, #11998e, #b3fcf6, #38ef7d);
+    }
   </style>
 </head>
+
 <body>
 
   <div class="container">
     <div class="card red">
       <div class="content">
-        <h1 >1</h1>
-        <h3 >Engineer CPP</h3>
-        <p >Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <h1>1</h1>
+        <h3>Engineer CPP</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
         <span>HTML5</span>
       </div>
     </div>
@@ -165,4 +187,5 @@
   </div>
 
 </body>
+
 </html>
